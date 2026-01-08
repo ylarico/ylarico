@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Yessenia Elvira Larico Gallardo! 👋
+I'm an Electrical Engineering student at the National University of Engineering (UNI), and I'm connecting energy systems with artificial intelligence.
 
-<!--
-**ylarico/ylarico** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 **Currently working on:**
+- Solar energy prediction models with Python.
 
-Here are some ideas to get you started:
+- SELF-Sustainable Greenhouse  powered by Solar and Wind Energy at CER-UNI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 **Currently learning:**
+- Huawei eNSP, MatLab, Linux.
+
+⚡ **Fun fact:**
+I operate CNC machinery and solar panel installation!
+
+#### 🛠 Languages and Tools
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-47A141?style=for-the-badge&logo=LaTeX&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
